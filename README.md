@@ -14,7 +14,7 @@
 <br/><br/>
 
 <a href="https://linkedin.com/in/nis2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="mailto:nishameela@email.com"><img src="https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
+<a href="mailto:nishameela@gmail.com"><img src="https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
 <a href="https://github.com/Nishameela"><img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
 
 <br/><br/>
@@ -112,6 +112,27 @@ I care most about the layer where **data engineering meets product engineering**
 ## 🚀 Featured Projects
 
 <details open>
+<summary><b>📄 Smart Resume Screener</b></summary>
+<br/>
+
+A hybrid deterministic + LLM resume-screening system that evaluates each candidate against a job description requirement-by-requirement, with cited evidence, instead of producing one opaque match score.
+
+| Category | Detail |
+|---|---|
+| **Stack** | FastAPI, Python, React, TypeScript, SQLite, Google Gemini API |
+| **Scale** | Requirement-by-requirement evidence matching, provider-agnostic LLM layer, 122 automated tests |
+| **Performance** | Retry/backoff + corrective-retry validation loop around every LLM call |
+| **Security** | Pydantic-validated LLM output on top of JSON-schema validation, centralized/tunable scoring config |
+| **Impact** | Deterministic checks ground each requirement in real resume evidence before the LLM judges it, rather than blending an unverifiable score in separately |
+| **Repository** | [github.com/Nishameela/smart-resume-screener-](https://github.com/Nishameela/smart-resume-screener-) |
+
+Designed and built the matching engine around evidence, not a single number: deterministic checks verify skill, experience, and education requirements directly against parsed resume data, then a provider-agnostic LLM layer (switchable between Anthropic and Gemini) judges each requirement with cited quotes from the resume, validated through Pydantic schemas with a corrective-retry loop for malformed output. Centralized, tunable scoring weights and penalties, a FastAPI backend, and a React/TypeScript frontend round out the system, backed by 122 automated tests.
+
+</details>
+
+<br/>
+
+<details>
 <summary><b>🔎 Crime Data Warehouse</b></summary>
 <br/>
 
@@ -124,7 +145,7 @@ End-to-end analytics platform that transforms raw multi-year crime records into 
 | **Performance** | GradientBoosting & Random Forest models for deployment/closure prediction |
 | **Security** | Local SQLite warehouse with structured, auditable ETL pipeline |
 | **Impact** | Custom Apriori engine for association-rule mining + rule-based NL chatbot over the warehouse |
-| **Repository** | [github.com/Nishameela](https://github.com/Nishameela) |
+| **Repository** | [github.com/Nishameela/crime-data-warehouse](https://github.com/Nishameela/crime-data-warehouse) |
 
 Built the ETL pipeline from raw records into a normalized star schema, then layered a multi-panel Seaborn dashboard, 15+ SQL analytics queries, and a from-scratch Apriori implementation on top for pattern mining across two years of crime data. Trained GradientBoosting and Random Forest models to support deployment and case-closure predictions, and capped it off with a rule-based natural-language chatbot for querying the warehouse conversationally.
 
@@ -246,18 +267,6 @@ Selected as a Scholar under a competitive national program; completed technical 
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Nishameela/Nishameela/output/github-contribution-grid-snake-dark.svg"/>
-
-<sub>Generated via the <a href="https://github.com/Platane/snk">snk</a> GitHub Action — set up the workflow on your profile repo to activate this.</sub>
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 ```yaml
@@ -286,7 +295,7 @@ Open To:
 
 <div align="center">
 
-<a href="mailto:nishameela@email.com"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:nishameela@gmail.com"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://linkedin.com/in/nis2"><img src="https://img.shields.io/badge/LinkedIn-4c1d95?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/Nishameela"><img src="https://img.shields.io/badge/GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white"/></a>
 
