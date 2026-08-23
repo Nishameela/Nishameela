@@ -141,7 +141,7 @@ End-to-end analytics platform that transforms raw multi-year crime records into 
 | Category | Detail |
 |---|---|
 | **Stack** | Python, SQLite, Pandas, Scikit-learn, Seaborn |
-| **Scale** | 2022–2024 crime data, star-schema warehouse, 15+ analytics queries |
+| **Scale** | 2020–2024 crime data, star-schema warehouse, 15+ analytics queries |
 | **Performance** | GradientBoosting & Random Forest models for deployment/closure prediction |
 | **Security** | Local SQLite warehouse with structured, auditable ETL pipeline |
 | **Impact** | Custom Apriori engine for association-rule mining + rule-based NL chatbot over the warehouse |
