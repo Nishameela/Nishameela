@@ -154,6 +154,48 @@ Built the ETL pipeline from raw records into a normalized star schema, then laye
 <br/>
 
 <details>
+<summary><b>🍽️ Fuzzy Restaurant Satisfaction Engine</b></summary>
+<br/>
+
+A fuzzy-logic inference system that scores a restaurant visit's overall customer satisfaction (0–100%) from seven weighted factors — food, service, ambience, cleanliness, price, wait time, and staff — using trapezoidal membership functions and a Mamdani rule base, without needing any labeled training data.
+
+| Category | Detail |
+|---|---|
+| **Stack** | Python, scikit-fuzzy, NumPy, Matplotlib |
+| **Scale** | 7 weighted input factors, ~28-rule fuzzy rule base, centroid defuzzification |
+| **Performance** | Runs instantly from the CLI — no model training or GPU required |
+| **Security** | Fully local, no external data or API dependency |
+| **Impact** | Captures graded, overlapping judgments ("good" vs. "excellent" food) that a crisp scoring formula can't represent naturally |
+| **Repository** | [github.com/Nishameela/fuzzy-restaurant-satisfaction-engine](https://github.com/Nishameela/fuzzy-restaurant-satisfaction-engine) |
+
+Customer satisfaction isn't a crisp function of its inputs — a single bad wait time can dominate an otherwise great visit, and category boundaries overlap. Built a Mamdani fuzzy inference system with trapezoidal membership functions across seven input factors and a hand-authored rule base, wired into a CLI and a reusable `SatisfactionEngine` class, with membership-function visualizations included for explainability.
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>🏥 Hospital Feedback System</b> — Coursework project, IBM Watson Studio, VIT-AP</summary>
+<br/>
+
+Routes free-text patient feedback into department categories (Staff, Pharmacy, Facilities, Doctor, Administration) using a FLAN-T5-XXL foundation model, few-shot prompted via IBM Watson Machine Learning, so hospital administrators can see where issues concentrate without reading every comment by hand.
+
+| Category | Detail |
+|---|---|
+| **Stack** | Python, IBM Watson Machine Learning, IBM Cloud Object Storage, scikit-learn |
+| **Scale** | 5-category classification, few-shot prompting (no fine-tuning), stratified train/test split |
+| **Performance** | Local TF-IDF + Logistic Regression baseline included as a runnable, credential-free alternative |
+| **Security** | All cloud credentials via environment variables, never hardcoded |
+| **Impact** | Classifies feedback by department without labeled training data at scale, via few-shot prompting instead of fine-tuning |
+| **Repository** | [github.com/Nishameela/Hospital-Feedback-System](https://github.com/Nishameela/Hospital-Feedback-System) |
+
+Originally an IBM Watson Studio notebook assignment. *Note: the repository code was reconstructed (with AI assistance) from the original project report and notebook output to turn it into a runnable, documented project — the underlying analysis and results are from the original coursework.*
+
+</details>
+
+<br/>
+
+<details>
 <summary><b>🧬 PharmaGuard (BioCyberX)</b> — Built at RIFT Hackathon (PhysicsWallah), 2026</summary>
 <br/>
 
